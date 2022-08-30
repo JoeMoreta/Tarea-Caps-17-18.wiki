@@ -167,67 +167,68 @@ Solucion:
 
 6. Determine la frecuencia crítica en cada una de las posiciones del interruptor en la red de filtros conmutados de la figura 18-40.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495181-a0a0e5b4-2f78-4b45-b152-1468b805d150.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495225-805eff39-c7df-4c59-ab8e-1fc2bda0ab40.png)
 
 8. En cada uno de los casos siguientes, exprese la relación de voltaje en dB
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495273-34aa62f1-08aa-4fe7-87ba-de51a3731c2c.png)
 
 10. Para cada filtro RC pasabajas, determine el voltaje de salida en dB con respecto a una entrada de 0 dB en las siguientes frecuencias (fc 1 kHz):
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495338-e7a13319-eef4-4593-b3ae-9f4002bcc759.png)
 
 12. La frecuencia crítica de un filtro pasaaltas es de 50 Hz. Determine a cuáles de las siguientes frecuencias se les permite pasar y cuáles son rechazadas:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495404-a81e6806-2110-4583-8941-d945bc24f87c.png)
 
 14. ¿Cuál es fc para cada filtro de la figura 18-41? Determine el voltaje de salida a fc en cada caso (Vent =10 V).
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495426-c097797b-f065-4789-b70e-823d7e628a91.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495457-db35ecf4-b756-4c76-8fe4-5c249f891ab7.png)
 
 16. Determine fc para cada una de las posiciones del interruptor en la figura 18-42.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495492-627a29f3-960a-42b4-b108-486f67ce6f50.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495526-0d5044dd-7159-4812-a852-4d2c49afc16d.png)
 
 18. Suponiendo que la resistencia de devanado de las bobinas mostradas en la figura 18-43 es de 10Ω, determine el ancho de banda para cada filtro.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495564-5d919eed-5689-4860-ae23-1fd000d523cb.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495602-43efc488-4a39-4163-953c-39b86400da77.png)
 
 20. Para cada filtro mostrado en la figura 18-44, determine la frecuencia central de la pasabanda. Ignore RW.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495638-c0b298ba-fa92-4356-8308-113a8b8c0ac0.png)
 
 24. Determine la frecuencia central para cada filtro mostrado en la figura 18-46.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495685-27652b74-1406-4048-b5d5-c064f9aae914.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495727-822ab627-eeb6-4198-bfea-6f9d9e36b469.png)
 
 26. Si la resistencia de las bobinas de la figura 18-47 es de 8 Ω, ¿cuál es el voltaje de salida en condición de resonancia cuando Vent = 50 V?
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495772-89fa32c0-4bfa-4562-93cb-30c271286111.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187495807-09004b8e-c6a7-4a10-8cce-d658c0520f84.png)
+
 ## Conclusiones:
 - Los filtros pasivo se utilizan en varias aplicaciones como los aparatos de sonido, los cuales son medidos con los decibeles el cual es el nivel de frecuencia de sonido que el oído humano puede percibir. 
 
