@@ -4,11 +4,11 @@
 - Determinar el ancho de banda de circuitos que son resonantes.
 
 ## **Marco Teórico:**
-### a) Capítulo 15:
+### a) Capítulo 17:
 
 ![image](https://user-images.githubusercontent.com/105681693/187346309-3ac24147-071d-4a8d-8125-d2b29b782030.png)
 
-### b) Capítulo 16:
+### b) Capítulo 18:
 
 ![image](https://user-images.githubusercontent.com/105681693/187346391-0dc7e891-0151-47cf-8167-db612de2bf81.png)
 
@@ -17,129 +17,131 @@
 
 2. Determine la impedancia en la figura 17-59 y exprésela en forma polar.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187492705-37b3ca17-1c20-4f3f-bf39-168b58d82efb.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187492764-5fbe4ebb-6584-4a11-b038-128294774f17.png)
 
 4. Para el circuito de la figura 17-59, determine la reactancia neta que hará que la magnitud de la impedancia sea igual a 100 Ω.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187492814-0ddf6048-409a-4e29-bcd7-e5113698e5c9.png)
 
 6. Trace el diagrama fasorial de voltaje para el circuito de la figura 17-59.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187492851-37798a37-eaa6-4c8b-81ba-2bb5bd74f0f1.png)
 
 10. En la figura 17-61, determine XL, XC, Z e I a la frecuencia resonante
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187492904-bb0eb1c3-0521-4828-a91c-263776421df9.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187492965-2eacac24-f60b-413e-8321-46824b0c089e.png)
 
 12. Para el circuito RLC de la figura 17-62, determine la frecuencia resonante.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493015-6433c6dc-bdb4-4e8b-a6f6-e691c7f7a1cd.png)
 
-image
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/187493076-6b129d92-0a03-4a0e-8231-0a4bdcf7c901.png)
 
 14. En la figura 17-62, determine el ángulo de fase entre el voltaje aplicado y la corriente a las frecuencias críticas. ¿Cuál es el ángulo de fase en condición de resonancia?
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493147-f302975e-4c92-495b-8d8a-b258a815e3b8.png)
 
 16. Exprese en forma polar la impedancia del circuito de la figura 17-63.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493199-f4e00988-8aa9-48a4-8b14-6c49cd7c71e9.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493234-15458061-26f5-4a1c-99ee-9f210d667e58.png)
 
 18. ¿A qué frecuencia el circuito de la figura 17-63 cambia su característica reactiva (de inductiva a capacitiva o viceversa)?
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493280-07ea883d-467d-4b87-bc11-f1dd5d0829c8.png)
 
 20. Determine la impedancia total del circuito de la figura 17-63 a 50 kHz.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493302-d3925cd7-dc9b-45b9-94ab-614656c065bf.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493349-86732c29-3f04-4c20-b832-1f75d9d5ec41.png)
 
 22. ¿Cuál es la impedancia de un circuito resonante ideal dispuesto en paralelo (sin resistencia en las ramas)?
 
--Dado que la corriente es total es de cero, la impedancia total del circuito LC en paralelo es infinitamente grande, es decir la impedancia es máxima a la frecuencia resonante y disminuye a frecuencias más bajas y más altas.
+- Puesto que la corriente es total es de 0, la impedancia total del circuito LC en paralelo es infinitamente grande, es decir que la impedancia es máxima a la frecuencia resonante y disminuye a frecuencias más bajas y más altas.
 
 24. ¿Cuánta corriente se extrae de la fuente de la figura 17-64 en condición de resonancia? ¿Cuáles son las corrientes inductiva y capacitiva en la frecuencia resonante?
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493556-a4286bda-0025-4145-ad18-53f62b6f049a.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493594-76c85253-c285-42ba-902a-da23d6c504f0.png)
 
 26. Encuentre la impedancia total para cada circuito de la figura 17-65
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493642-6ecd2aa4-340c-4e5c-aa95-6748d2b1ffb1.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493689-776fbd14-d82f-4c0a-a6d1-5e03afdab500.png)
 
 28. Determine el voltaje entre las terminales de cada elemento mostrado en la figura 17-66, y expréselo en forma polar.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493741-8af9ac4a-040f-46e2-8ec8-cfa10f293e78.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493773-4fea40a1-c16c-4930-aad9-91d4b46ed0cd.png)
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493825-f24ca0d0-e817-411e-9906-4cd86eb18d23.png)
 
 30. ¿Cuál es la corriente a través de R2 en la figura 17-67?
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493892-3c424089-f060-40a0-94ef-d89347a82451.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493931-3e7e0baa-157a-453d-b844-701cf36c3ff6.png)
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493952-411fff77-ae4a-4a09-9963-dafe9c66f9ca.png)
 
 32.Determine la resistencia y la reactancia totales en la figura 17-68.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187493985-fc0f1eea-f5d5-426a-9301-bb3e4d4c3370.png)
 
 Solucion:
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187494021-fa661aa6-7049-4c54-a25c-1f6d7da74032.png)
 
 34. Determine si existe un valor de C que hará Vab = 0 V en la figura 17-69. Si no lo hay, explique la razón.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187494046-053e6f4d-ff31-47d4-82ff-2f6d056079ec.png)
 
--No puede ser Vab = 0 V, ya que, la rama LC no presenta resistencia siendo así que, el voltaje de ab solo pueda tener un ángulo de fase de (0°, 90°, -90°), y que él Va no es igual al Vb en magnitud ni en ángulo de fase.
+-No puede ser Vab = 0V porque la rama LC no presenta resistencia, entonces el voltaje de ab solo puede tener un ángulo de fase de (0°, 90°, -90°), y el Va no es igual al Vb en magnitud ni en ángulo de fase.
 
 36. ¿Cuántas frecuencias resonantes hay en el circuito de la figura 17-70 ¿Por qué?
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187494285-77fbf737-5528-4883-ad3b-af6d2c3a2738.png)
 
--Hay dos frecuencias resonantes en el circuito ya que, se necesita calcular la frecuencia resonante paralela y en serie.
+-Hay dos frecuencias resonantes en el circuito puesto que se va a calcular la frecuencia resonante paralela y en serie.
 
 38. Diseñe una red resonante en paralelo usando una sola bobina y capacitores seleccionables mediante un interruptor para producir las siguientes frecuencias resonantes: 8 MHz, 9 MHz, 10 MHz, y 11 MHz. Suponga una bobina de 10 µH con resistencia de devanado de 5 Ω.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187494564-82f4bc80-4716-4b01-b266-88fbb624a096.png)
 
 40. Si la frecuencia crítica baja es de 2400 Hz y la frecuencia crítica alta es de 2800 Hz, ¿cuál es el ancho de banda? ¿Cuál es la frecuencia resonante?
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187494605-f1e689f8-a22f-4568-8840-20fce81f82c7.png)
 
-42. En un circuito tanque, ¿qué valores de L y C deberán utilizarse para obtener una frecuencia resonante de 8 kHz? El ancho de banda debe ser de 800 Hz. La resistencia de devanado del circuito es de 10 Ω.
+42. En un circuito tanque, ¿Qué valores de L y C deberán utilizarse para obtener una frecuencia resonante de 8 kHz? El ancho de banda debe ser de 800 Hz. La resistencia de devanado del circuito es de 10 Ω.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187494740-1950150d-a94e-472c-b70c-6853fa3fa85c.png)
 
 ### Capítulo 18:
 
@@ -157,9 +159,11 @@ image
 
 4. ¿Cuál es fc para cada filtro mostrado en la figura 18-38? Determine el voltaje de salida a fc en cada caso cuando Vent 5 V.
 
-image
+![image](https://user-images.githubusercontent.com/105681693/187494909-caf1ab71-61dc-495e-a9c2-9009d615f8d3.png)
 
-image
+Solucion: 
+
+![image](https://user-images.githubusercontent.com/105681693/187494944-07fe3e06-d3d5-4c6b-badd-8edd3f4c9ba0.png)
 
 6. Determine la frecuencia crítica en cada una de las posiciones del interruptor en la red de filtros conmutados de la figura 18-40.
 
