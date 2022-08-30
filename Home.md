@@ -232,10 +232,6 @@ Solucion:
 ## Conclusiones:
 - Los filtros pasivo se utilizan en varias aplicaciones como los aparatos de sonido, los cuales son medidos con los decibeles el cual es el nivel de frecuencia de sonido que el oído humano puede percibir. 
 
-## Recomendaciones:
-- 
-- 
-
 ## Bibliografía:
 
 - https://www.canva.com/design/DAFKSqnvFwQ/mbvjUCHuShXxYbt00RHw2Q/edit?utm_content=DAFKSqnvFwQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton 
